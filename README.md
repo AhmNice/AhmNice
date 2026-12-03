@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/musa-muhammed-awwal-3bbb46235/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:your.talk2muhammedawwal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="mailto:talk2muhammedawwal@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://awwalcodes.xyz"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 </p>
 
@@ -94,4 +94,4 @@ I'm a Computer Science graduate who enjoys turning real-world problems into reli
 
 ## Let's Connect
 
-I'm open to **software engineering roles, collaborations, and interesting projects**. The best way to reach me is by [email](mailto:your.talk2muhammed@gmail.com) or [LinkedIn](https://www.linkedin.com/in/musa-muhammed-awwal-3bbb46235/).
+I'm open to **software engineering roles, collaborations, and interesting projects**. The best way to reach me is by [email](mailto:talk2muhammedawwal@gmail.com) or [LinkedIn](https://www.linkedin.com/in/musa-muhammed-awwal-3bbb46235/).
